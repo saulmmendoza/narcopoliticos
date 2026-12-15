@@ -117,6 +117,34 @@ mappress-map.mapp-layout {
 	visibility: inherit !important;
 }
 
+/* Themes style every button (padding, size, background), which hides the MapLibre GL / Mapbox GL control icons.
+   The background is !important: a theme's :not() chain (Twenty Twenty-One) outranks any plain selector */
+.mapp-canvas .maplibregl-ctrl-group button:not(:disabled):hover, .mapp-canvas .mapboxgl-ctrl-group button:not(:disabled):hover {
+	background-color: rgb(0 0 0 / 5%) !important;
+}
+
+.mapp-canvas .maplibregl-ctrl-group button, .mapp-canvas .mapboxgl-ctrl-group button {
+	background-color: transparent !important;
+	box-shadow: none;
+	height: 29px;
+	margin: 0;
+	min-height: 0;
+	min-width: 0;
+	padding: 0;
+	width: 29px;
+}
+
+.mapp-canvas .mapboxgl-ctrl-attrib-button {
+	background-color: rgb(255 255 255 / 50%) !important;
+	box-shadow: none;
+	height: 24px;
+	margin: 0;
+	min-height: 0;
+	min-width: 0;
+	padding: 0;
+	width: 24px;
+}
+
 .leaflet-container .leaflet-control-attribution, .leaflet-container .leaflet-control-attribution * {
 	font-size: 8px !important;
 }
